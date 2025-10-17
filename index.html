@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> My Profile Card</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body class="container">
+  <main>
+    <article data-testid="test-profile-card">
+      <header>
+        <h2 data-testid="test-user-name">Regina Ibe</h2>
+      </header>
+
+      <figure>
+        <img 
+          src="meee.jpeg" 
+          alt="User avatar" 
+          data-testid="test-user-avatar"
+          id="avatar-image"
+        />
+        <figcaption>
+          i love💞🥰😍 how i look😎.
+        </figcaption>
+      </figure>
+<div>
+      <p data-testid="test-user-bio">
+        Heya 👋! I'm Gina, 
+        <br/>
+        a front-end developer with a love for my bed🛏️, good movies🎥 and nature🌵🌅🌊.
+      </p>
+
+      <p data-testid="test-user-time" id="current-time">
+        current-time:
+      </p>
+</div>
+<section>
+    <h3>Social Media</h3>
+      <nav aria-label="User social links" >
+        <ul data-testid="test-user-social-links" class="socials">
+          <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+          <li><a href="https://github.com/ugo-reg" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+          <li><a href="
+https://www.linkedin.com/in/regina-frontend-dev/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+        </ul>
+      </nav>
+</section>
+      <section>
+        <h3>Hobbies</h3>
+        <ul data-testid="test-user-hobbies">
+          <li>Reading📔</li>
+          <li>Sleep 😴</li>
+          <li>Nature🌵🌅🌊</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Dislikes</h3>
+        <ul data-testid="test-user-dislikes">
+          <li>Slow websites</li>
+          <li>humid weather</li>
+          <li>dirty places</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
